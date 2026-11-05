@@ -1,6 +1,10 @@
 collection_name: agent
 persist_directory: chroma_db
 k: 3
+# 检索模式：vector=纯向量（原始行为，便于回退对比），hybrid=BM25+向量 RRF 融合
+retrieval_mode: hybrid
+hybrid_pool: 10   # 每一路各召回多少条进融合池
+rrf_k: 60         # RRF 平滑常数，论文默认 60
 data_path: data
 md5_hex_store: md5.text
 allow_knowledge_file_type: ["txt","pdf"]

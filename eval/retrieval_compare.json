@@ -1,0 +1,1475 @@
+{
+  "vector": {
+    "summary": {
+      "tag": "vector",
+      "n": 50,
+      "avg_kw_recall": 0.9,
+      "kw_full_rate": 0.78,
+      "src_hit_rate": 0.98,
+      "multi_hop_n": 50,
+      "multi_hop_full_rate": 0.78
+    },
+    "rows": [
+      {
+        "id": "KB-01",
+        "question": "激光雷达导航（LDS）是怎么工作的？",
+        "n_kw": 3,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品功能.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人智能体与AI功能.txt"
+        ]
+      },
+      {
+        "id": "KB-02",
+        "question": "视觉导航 vSLAM 适合什么环境使用？",
+        "n_kw": 4,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品功能.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt"
+        ]
+      },
+      {
+        "id": "KB-03",
+        "question": "陀螺仪导航有什么特点？",
+        "n_kw": 3,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品功能.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人常见故障处理.txt"
+        ]
+      },
+      {
+        "id": "KB-04",
+        "question": "边刷和滚刷分别是干什么用的？",
+        "n_kw": 5,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人常见故障处理.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品功能.txt"
+        ]
+      },
+      {
+        "id": "KB-05",
+        "question": "扫地机器人的吸力一般有多大？",
+        "n_kw": 3,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品功能.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人智能体与AI功能.txt"
+        ]
+      },
+      {
+        "id": "KB-06",
+        "question": "拖地用的水箱有哪几种？有什么区别？",
+        "n_kw": 3,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品功能.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人常见故障处理.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt"
+        ]
+      },
+      {
+        "id": "KB-07",
+        "question": "电量低于多少会自动回充？充完电会继续打扫吗？",
+        "n_kw": 2,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品功能.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人智能体与AI功能.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人智能体与AI功能.txt"
+        ]
+      },
+      {
+        "id": "KB-08",
+        "question": "怎么设置不让机器人去扫某个区域？",
+        "n_kw": 3,
+        "missed": [
+          "虚拟墙",
+          "禁区",
+          "App"
+        ],
+        "kw_recall": 0.0,
+        "kw_full": false,
+        "src_hit": false,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人智能体与AI功能.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt"
+        ]
+      },
+      {
+        "id": "KB-09",
+        "question": "复式楼或别墅能用吗？支持几张地图？",
+        "n_kw": 4,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品功能.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人常见故障处理.txt"
+        ]
+      },
+      {
+        "id": "KB-10",
+        "question": "可以用语音控制吗？支持哪些音箱？",
+        "n_kw": 3,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品功能.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人智能体与AI功能.txt"
+        ]
+      },
+      {
+        "id": "KB-11",
+        "question": "视频巡航是什么功能？",
+        "n_kw": 3,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品功能.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt"
+        ]
+      },
+      {
+        "id": "KB-12",
+        "question": "激光雷达导航、视觉导航和陀螺仪导航有什么区别？",
+        "n_kw": 4,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品功能.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人智能体与AI功能.txt"
+        ]
+      },
+      {
+        "id": "KB-13",
+        "question": "X 系列是什么定位？有哪些配置？",
+        "n_kw": 5,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt"
+        ]
+      },
+      {
+        "id": "KB-14",
+        "question": "S 系列有哪些配置？适合多大户型？",
+        "n_kw": 5,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt"
+        ]
+      },
+      {
+        "id": "KB-15",
+        "question": "C 系列适合什么人？配置怎么样？",
+        "n_kw": 5,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt"
+        ]
+      },
+      {
+        "id": "KB-16",
+        "question": "X、S、C 三个系列的吸力分别是多少？",
+        "n_kw": 3,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt"
+        ]
+      },
+      {
+        "id": "KB-17",
+        "question": "哪些系列支持多楼层地图？",
+        "n_kw": 4,
+        "missed": [
+          "C 系列不支持"
+        ],
+        "kw_recall": 0.75,
+        "kw_full": false,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品功能.txt"
+        ]
+      },
+      {
+        "id": "KB-18",
+        "question": "自动集尘功能哪些系列有？",
+        "n_kw": 3,
+        "missed": [
+          "C 系列"
+        ],
+        "kw_recall": 0.667,
+        "kw_full": false,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt"
+        ]
+      },
+      {
+        "id": "KB-19",
+        "question": "我家 160 平米，应该选哪个系列？",
+        "n_kw": 2,
+        "missed": [
+          "X 系列"
+        ],
+        "kw_recall": 0.5,
+        "kw_full": false,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt"
+        ]
+      },
+      {
+        "id": "KB-20",
+        "question": "120 平米的房子买哪个系列性价比最高？",
+        "n_kw": 2,
+        "missed": [
+          "S 系列"
+        ],
+        "kw_recall": 0.5,
+        "kw_full": false,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt"
+        ]
+      },
+      {
+        "id": "KB-21",
+        "question": "我是租房的，房子 60 平，买哪款合适？",
+        "n_kw": 2,
+        "missed": [
+          "C 系列"
+        ],
+        "kw_recall": 0.5,
+        "kw_full": false,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt"
+        ]
+      },
+      {
+        "id": "KB-22",
+        "question": "家里养宠物，机器老是缠毛发，怎么选？",
+        "n_kw": 3,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品功能.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt"
+        ]
+      },
+      {
+        "id": "KB-23",
+        "question": "C 系列有激光导航吗？",
+        "n_kw": 2,
+        "missed": [
+          "没有"
+        ],
+        "kw_recall": 0.5,
+        "kw_full": false,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt"
+        ]
+      },
+      {
+        "id": "KB-24",
+        "question": "视频巡航功能哪些系列有？",
+        "n_kw": 3,
+        "missed": [
+          "X 系列"
+        ],
+        "kw_recall": 0.667,
+        "kw_full": false,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt"
+        ]
+      },
+      {
+        "id": "KB-25",
+        "question": "每次扫地前我要做什么准备？",
+        "n_kw": 4,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品功能.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt"
+        ]
+      },
+      {
+        "id": "KB-26",
+        "question": "哪些地方不能让机器人进去拖？",
+        "n_kw": 4,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt"
+        ]
+      },
+      {
+        "id": "KB-27",
+        "question": "尘盒多久清理一次？",
+        "n_kw": 3,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt"
+        ]
+      },
+      {
+        "id": "KB-28",
+        "question": "滤网怎么保养？",
+        "n_kw": 3,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt"
+        ]
+      },
+      {
+        "id": "KB-29",
+        "question": "边刷多久换一次？",
+        "n_kw": 3,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人常见故障处理.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人常见故障处理.txt"
+        ]
+      },
+      {
+        "id": "KB-30",
+        "question": "滚刷的更换周期是多久？",
+        "n_kw": 3,
+        "missed": [
+          "1 年"
+        ],
+        "kw_recall": 0.667,
+        "kw_full": false,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人常见故障处理.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品功能.txt"
+        ]
+      },
+      {
+        "id": "KB-31",
+        "question": "电池什么时候该换？",
+        "n_kw": 2,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人常见故障处理.txt"
+        ]
+      },
+      {
+        "id": "KB-32",
+        "question": "传感器要怎么维护？",
+        "n_kw": 4,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt"
+        ]
+      },
+      {
+        "id": "KB-33",
+        "question": "拖地水箱里加什么水比较好？",
+        "n_kw": 4,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品功能.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人常见故障处理.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt"
+        ]
+      },
+      {
+        "id": "KB-34",
+        "question": "拖地功能适合什么地面？",
+        "n_kw": 3,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品功能.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt"
+        ]
+      },
+      {
+        "id": "KB-35",
+        "question": "木地板拖地水量调多少合适？",
+        "n_kw": 2,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人常见故障处理.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品功能.txt"
+        ]
+      },
+      {
+        "id": "KB-36",
+        "question": "冬天长时间不用，机器怎么存放？",
+        "n_kw": 2,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人常见故障处理.txt"
+        ]
+      },
+      {
+        "id": "KB-37",
+        "question": "边刷不转了怎么办？",
+        "n_kw": 4,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人常见故障处理.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人常见故障处理.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt"
+        ]
+      },
+      {
+        "id": "KB-38",
+        "question": "滚刷不转或者有异响是什么原因？",
+        "n_kw": 3,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人常见故障处理.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人常见故障处理.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt"
+        ]
+      },
+      {
+        "id": "KB-39",
+        "question": "机器开不了机也充不进电，怎么排查？",
+        "n_kw": 4,
+        "missed": [
+          "30 分钟"
+        ],
+        "kw_recall": 0.75,
+        "kw_full": false,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人常见故障处理.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人常见故障处理.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人常见故障处理.txt"
+        ]
+      },
+      {
+        "id": "KB-40",
+        "question": "充电充不上，是不是接触不好？怎么处理？",
+        "n_kw": 4,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人常见故障处理.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人常见故障处理.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人常见故障处理.txt"
+        ]
+      },
+      {
+        "id": "KB-41",
+        "question": "拖地不出水了怎么办？",
+        "n_kw": 4,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人常见故障处理.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品功能.txt"
+        ]
+      },
+      {
+        "id": "KB-42",
+        "question": "拖地出水太多了，地上全是水，怎么调？",
+        "n_kw": 3,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人常见故障处理.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品功能.txt"
+        ]
+      },
+      {
+        "id": "KB-43",
+        "question": "机器老是迷路、找不到充电座，怎么回事？",
+        "n_kw": 3,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人常见故障处理.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人常见故障处理.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品功能.txt"
+        ]
+      },
+      {
+        "id": "KB-44",
+        "question": "充电座应该放在什么位置？",
+        "n_kw": 2,
+        "missed": [
+          "1 米"
+        ],
+        "kw_recall": 0.5,
+        "kw_full": false,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人常见故障处理.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人常见故障处理.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt"
+        ]
+      },
+      {
+        "id": "KB-45",
+        "question": "视觉导航的机器在晚上老是定位失败，怎么办？",
+        "n_kw": 3,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人常见故障处理.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人常见故障处理.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品功能.txt"
+        ]
+      },
+      {
+        "id": "KB-46",
+        "question": "滚刷的皮带断了，要换什么？",
+        "n_kw": 2,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人常见故障处理.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人常见故障处理.txt"
+        ]
+      },
+      {
+        "id": "KB-47",
+        "question": "你们说的智能体到底是什么？",
+        "n_kw": 3,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人智能体与AI功能.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人智能体与AI功能.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人智能体与AI功能.txt"
+        ]
+      },
+      {
+        "id": "KB-48",
+        "question": "智能识别能识别出什么？",
+        "n_kw": 3,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人智能体与AI功能.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人智能体与AI功能.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人智能体与AI功能.txt"
+        ]
+      },
+      {
+        "id": "KB-49",
+        "question": "智能避障能避开哪些东西？",
+        "n_kw": 3,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人智能体与AI功能.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人智能体与AI功能.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人智能体与AI功能.txt"
+        ]
+      },
+      {
+        "id": "KB-50",
+        "question": "ReAct 流程具体是哪几步？",
+        "n_kw": 4,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人智能体与AI功能.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人智能体与AI功能.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人智能体与AI功能.txt"
+        ]
+      }
+    ]
+  },
+  "hybrid": {
+    "summary": {
+      "tag": "hybrid",
+      "n": 50,
+      "avg_kw_recall": 0.905,
+      "kw_full_rate": 0.8,
+      "src_hit_rate": 0.98,
+      "multi_hop_n": 50,
+      "multi_hop_full_rate": 0.8
+    },
+    "rows": [
+      {
+        "id": "KB-01",
+        "question": "激光雷达导航（LDS）是怎么工作的？",
+        "n_kw": 3,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品功能.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人智能体与AI功能.txt"
+        ]
+      },
+      {
+        "id": "KB-02",
+        "question": "视觉导航 vSLAM 适合什么环境使用？",
+        "n_kw": 4,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品功能.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人常见故障处理.txt"
+        ]
+      },
+      {
+        "id": "KB-03",
+        "question": "陀螺仪导航有什么特点？",
+        "n_kw": 3,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品功能.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人智能体与AI功能.txt"
+        ]
+      },
+      {
+        "id": "KB-04",
+        "question": "边刷和滚刷分别是干什么用的？",
+        "n_kw": 5,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人常见故障处理.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品功能.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt"
+        ]
+      },
+      {
+        "id": "KB-05",
+        "question": "扫地机器人的吸力一般有多大？",
+        "n_kw": 3,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": false,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt"
+        ]
+      },
+      {
+        "id": "KB-06",
+        "question": "拖地用的水箱有哪几种？有什么区别？",
+        "n_kw": 3,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品功能.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人常见故障处理.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt"
+        ]
+      },
+      {
+        "id": "KB-07",
+        "question": "电量低于多少会自动回充？充完电会继续打扫吗？",
+        "n_kw": 2,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品功能.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人智能体与AI功能.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人智能体与AI功能.txt"
+        ]
+      },
+      {
+        "id": "KB-08",
+        "question": "怎么设置不让机器人去扫某个区域？",
+        "n_kw": 3,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人智能体与AI功能.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品功能.txt"
+        ]
+      },
+      {
+        "id": "KB-09",
+        "question": "复式楼或别墅能用吗？支持几张地图？",
+        "n_kw": 4,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品功能.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人常见故障处理.txt"
+        ]
+      },
+      {
+        "id": "KB-10",
+        "question": "可以用语音控制吗？支持哪些音箱？",
+        "n_kw": 3,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品功能.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人智能体与AI功能.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品功能.txt"
+        ]
+      },
+      {
+        "id": "KB-11",
+        "question": "视频巡航是什么功能？",
+        "n_kw": 3,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品功能.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt"
+        ]
+      },
+      {
+        "id": "KB-12",
+        "question": "激光雷达导航、视觉导航和陀螺仪导航有什么区别？",
+        "n_kw": 4,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品功能.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt"
+        ]
+      },
+      {
+        "id": "KB-13",
+        "question": "X 系列是什么定位？有哪些配置？",
+        "n_kw": 5,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt"
+        ]
+      },
+      {
+        "id": "KB-14",
+        "question": "S 系列有哪些配置？适合多大户型？",
+        "n_kw": 5,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt"
+        ]
+      },
+      {
+        "id": "KB-15",
+        "question": "C 系列适合什么人？配置怎么样？",
+        "n_kw": 5,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt"
+        ]
+      },
+      {
+        "id": "KB-16",
+        "question": "X、S、C 三个系列的吸力分别是多少？",
+        "n_kw": 3,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt"
+        ]
+      },
+      {
+        "id": "KB-17",
+        "question": "哪些系列支持多楼层地图？",
+        "n_kw": 4,
+        "missed": [
+          "C 系列不支持"
+        ],
+        "kw_recall": 0.75,
+        "kw_full": false,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品功能.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt"
+        ]
+      },
+      {
+        "id": "KB-18",
+        "question": "自动集尘功能哪些系列有？",
+        "n_kw": 3,
+        "missed": [
+          "C 系列"
+        ],
+        "kw_recall": 0.667,
+        "kw_full": false,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt"
+        ]
+      },
+      {
+        "id": "KB-19",
+        "question": "我家 160 平米，应该选哪个系列？",
+        "n_kw": 2,
+        "missed": [
+          "X 系列"
+        ],
+        "kw_recall": 0.5,
+        "kw_full": false,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt"
+        ]
+      },
+      {
+        "id": "KB-20",
+        "question": "120 平米的房子买哪个系列性价比最高？",
+        "n_kw": 2,
+        "missed": [
+          "S 系列"
+        ],
+        "kw_recall": 0.5,
+        "kw_full": false,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt"
+        ]
+      },
+      {
+        "id": "KB-21",
+        "question": "我是租房的，房子 60 平，买哪款合适？",
+        "n_kw": 2,
+        "missed": [
+          "C 系列"
+        ],
+        "kw_recall": 0.5,
+        "kw_full": false,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品功能.txt"
+        ]
+      },
+      {
+        "id": "KB-22",
+        "question": "家里养宠物，机器老是缠毛发，怎么选？",
+        "n_kw": 3,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品功能.txt"
+        ]
+      },
+      {
+        "id": "KB-23",
+        "question": "C 系列有激光导航吗？",
+        "n_kw": 2,
+        "missed": [
+          "没有"
+        ],
+        "kw_recall": 0.5,
+        "kw_full": false,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品功能.txt"
+        ]
+      },
+      {
+        "id": "KB-24",
+        "question": "视频巡航功能哪些系列有？",
+        "n_kw": 3,
+        "missed": [
+          "X 系列"
+        ],
+        "kw_recall": 0.667,
+        "kw_full": false,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品功能.txt"
+        ]
+      },
+      {
+        "id": "KB-25",
+        "question": "每次扫地前我要做什么准备？",
+        "n_kw": 4,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品功能.txt"
+        ]
+      },
+      {
+        "id": "KB-26",
+        "question": "哪些地方不能让机器人进去拖？",
+        "n_kw": 4,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人智能体与AI功能.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人智能体与AI功能.txt"
+        ]
+      },
+      {
+        "id": "KB-27",
+        "question": "尘盒多久清理一次？",
+        "n_kw": 3,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt"
+        ]
+      },
+      {
+        "id": "KB-28",
+        "question": "滤网怎么保养？",
+        "n_kw": 3,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt"
+        ]
+      },
+      {
+        "id": "KB-29",
+        "question": "边刷多久换一次？",
+        "n_kw": 3,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人常见故障处理.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品功能.txt"
+        ]
+      },
+      {
+        "id": "KB-30",
+        "question": "滚刷的更换周期是多久？",
+        "n_kw": 3,
+        "missed": [
+          "1 年"
+        ],
+        "kw_recall": 0.667,
+        "kw_full": false,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人常见故障处理.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品功能.txt"
+        ]
+      },
+      {
+        "id": "KB-31",
+        "question": "电池什么时候该换？",
+        "n_kw": 2,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人常见故障处理.txt"
+        ]
+      },
+      {
+        "id": "KB-32",
+        "question": "传感器要怎么维护？",
+        "n_kw": 4,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt"
+        ]
+      },
+      {
+        "id": "KB-33",
+        "question": "拖地水箱里加什么水比较好？",
+        "n_kw": 4,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品功能.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人常见故障处理.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt"
+        ]
+      },
+      {
+        "id": "KB-34",
+        "question": "拖地功能适合什么地面？",
+        "n_kw": 3,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品功能.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品功能.txt"
+        ]
+      },
+      {
+        "id": "KB-35",
+        "question": "木地板拖地水量调多少合适？",
+        "n_kw": 2,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人常见故障处理.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品功能.txt"
+        ]
+      },
+      {
+        "id": "KB-36",
+        "question": "冬天长时间不用，机器怎么存放？",
+        "n_kw": 2,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt"
+        ]
+      },
+      {
+        "id": "KB-37",
+        "question": "边刷不转了怎么办？",
+        "n_kw": 4,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人常见故障处理.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人常见故障处理.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt"
+        ]
+      },
+      {
+        "id": "KB-38",
+        "question": "滚刷不转或者有异响是什么原因？",
+        "n_kw": 3,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人常见故障处理.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人常见故障处理.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt"
+        ]
+      },
+      {
+        "id": "KB-39",
+        "question": "机器开不了机也充不进电，怎么排查？",
+        "n_kw": 4,
+        "missed": [
+          "30 分钟",
+          "擦拭",
+          "适配器",
+          "亏电"
+        ],
+        "kw_recall": 0.0,
+        "kw_full": false,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人常见故障处理.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人常见故障处理.txt"
+        ]
+      },
+      {
+        "id": "KB-40",
+        "question": "充电充不上，是不是接触不好？怎么处理？",
+        "n_kw": 4,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人常见故障处理.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人常见故障处理.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt"
+        ]
+      },
+      {
+        "id": "KB-41",
+        "question": "拖地不出水了怎么办？",
+        "n_kw": 4,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人常见故障处理.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品功能.txt"
+        ]
+      },
+      {
+        "id": "KB-42",
+        "question": "拖地出水太多了，地上全是水，怎么调？",
+        "n_kw": 3,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人常见故障处理.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品功能.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt"
+        ]
+      },
+      {
+        "id": "KB-43",
+        "question": "机器老是迷路、找不到充电座，怎么回事？",
+        "n_kw": 3,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人常见故障处理.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人常见故障处理.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品功能.txt"
+        ]
+      },
+      {
+        "id": "KB-44",
+        "question": "充电座应该放在什么位置？",
+        "n_kw": 2,
+        "missed": [
+          "1 米"
+        ],
+        "kw_recall": 0.5,
+        "kw_full": false,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人常见故障处理.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人常见故障处理.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品功能.txt"
+        ]
+      },
+      {
+        "id": "KB-45",
+        "question": "视觉导航的机器在晚上老是定位失败，怎么办？",
+        "n_kw": 3,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人常见故障处理.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品功能.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品型号与选型指南.txt"
+        ]
+      },
+      {
+        "id": "KB-46",
+        "question": "滚刷的皮带断了，要换什么？",
+        "n_kw": 2,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人常见故障处理.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人使用与维护技巧.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人产品功能.txt"
+        ]
+      },
+      {
+        "id": "KB-47",
+        "question": "你们说的智能体到底是什么？",
+        "n_kw": 3,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人智能体与AI功能.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人智能体与AI功能.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人智能体与AI功能.txt"
+        ]
+      },
+      {
+        "id": "KB-48",
+        "question": "智能识别能识别出什么？",
+        "n_kw": 3,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人智能体与AI功能.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人智能体与AI功能.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人智能体与AI功能.txt"
+        ]
+      },
+      {
+        "id": "KB-49",
+        "question": "智能避障能避开哪些东西？",
+        "n_kw": 3,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人智能体与AI功能.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人智能体与AI功能.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人智能体与AI功能.txt"
+        ]
+      },
+      {
+        "id": "KB-50",
+        "question": "ReAct 流程具体是哪几步？",
+        "n_kw": 4,
+        "missed": [],
+        "kw_recall": 1.0,
+        "kw_full": true,
+        "src_hit": true,
+        "top_sources": [
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人智能体与AI功能.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人智能体与AI功能.txt",
+          "D:\\PythonProject\\AI大模型RAG与智能体开发_Agent项目\\data\\扫地机器人智能体与AI功能.txt"
+        ]
+      }
+    ]
+  }
+}

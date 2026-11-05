@@ -32,8 +32,27 @@ class VectorStoreService:
             length_function=len
         )
 
-    def get_retriever(self):  # 修正：selfself → self
+    def get_retriever(self):
+        """按 config/chroma.yml 的 retrieval_mode 选择检索器。
+        vector=纯向量（原始行为），hybrid=BM25+向量 RRF 融合。
+        保留开关是为了出问题时能一行配置回退，也方便做前后对比评测。
+        """
+        mode = chroma_conf.get("retrieval_mode", "vector")
+        if mode == "hybrid":
+            return self.get_hybrid_retriever()
+        return self.get_vector_retriever()
+
+    def get_vector_retriever(self):
         return self.vector_store.as_retriever(search_kwargs={"k": chroma_conf["k"]})
+
+    def get_hybrid_retriever(self):
+        from rag.hybrid_retriever import HybridRetriever
+        return HybridRetriever(
+            self.vector_store,
+            k=chroma_conf["k"],
+            pool=chroma_conf.get("hybrid_pool", 10),
+            rrf_k=chroma_conf.get("rrf_k", 60),
+        )
 
     def check_md5_hex(self, md5_for_check: str):  # 修正：添加 self 参数
         md5_path = get_abs_path(chroma_conf["md5_hex_store"])
