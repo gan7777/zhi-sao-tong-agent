@@ -132,12 +132,26 @@ def run_one(agent, case):
 
 
 def main():
+    global OUT_PATH
     cases = json.loads(SET_PATH.read_text(encoding="utf-8"))
 
     limit = None
     if len(sys.argv) > 1 and not sys.argv[1].startswith("--"):
         limit = int(sys.argv[1])
         cases = cases[:limit]
+
+    # --only KB-08,KB-18 ：只跑指定用例，用于改完检索/提示词后做小样本回归
+    if "--only" in sys.argv:
+        ids = sys.argv[sys.argv.index("--only") + 1].split(",")
+        ids = [i.strip() for i in ids if i.strip()]
+        cases = [c for c in cases if c["id"] in ids]
+        print(f"--only 命中 {len(cases)} 条：{[c['id'] for c in cases]}", flush=True)
+
+    # --out 指定结果文件，避免小样本回归覆盖 70 条基线
+    if "--out" in sys.argv:
+        OUT_PATH = Path(sys.argv[sys.argv.index("--out") + 1])
+        if not OUT_PATH.is_absolute():
+            OUT_PATH = Path(__file__).parent / OUT_PATH
 
     fresh = "--fresh" in sys.argv
     done_ids, old_results = (set(), []) if fresh else load_done()
