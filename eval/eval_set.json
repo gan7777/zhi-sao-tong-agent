@@ -1,0 +1,632 @@
+[
+  {
+    "id": "KB-01",
+    "type": "answerable",
+    "category": "产品功能-导航",
+    "question": "激光雷达导航（LDS）是怎么工作的？",
+    "key_points": ["顶部旋转激光模块", "360 度扫描房间", "构建高精度地图", "弓字形规律清扫，不重复不漏扫"],
+    "keywords": ["360", "高精度地图", "弓"],
+    "source": "扫地机器人产品功能.txt"
+  },
+  {
+    "id": "KB-02",
+    "type": "answerable",
+    "category": "产品功能-导航",
+    "question": "视觉导航 vSLAM 适合什么环境使用？",
+    "key_points": ["顶置摄像头捕捉天花板特征点定位", "适合激光雷达被遮挡的环境"],
+    "keywords": ["摄像头", "天花板", "特征点", "遮挡"],
+    "source": "扫地机器人产品功能.txt"
+  },
+  {
+    "id": "KB-03",
+    "type": "answerable",
+    "category": "产品功能-导航",
+    "question": "陀螺仪导航有什么特点？",
+    "key_points": ["感知角度变化", "辅助路径规划", "成本较低", "适合入门级产品"],
+    "keywords": ["角度", "成本", "入门"],
+    "source": "扫地机器人产品功能.txt"
+  },
+  {
+    "id": "KB-04",
+    "type": "answerable",
+    "category": "产品功能-清洁系统",
+    "question": "边刷和滚刷分别是干什么用的？",
+    "key_points": ["边刷负责把墙角垃圾扫入吸口范围", "滚刷负责拍打地面、卷起深层灰尘", "滚刷材质分橡胶滚刷（防缠绕）和毛刷滚刷（清洁更彻底）"],
+    "keywords": ["墙角", "吸口", "拍打", "橡胶", "毛刷"],
+    "source": "扫地机器人产品功能.txt"
+  },
+  {
+    "id": "KB-05",
+    "type": "answerable",
+    "category": "产品功能-清洁系统",
+    "question": "扫地机器人的吸力一般有多大？",
+    "key_points": ["以 Pa（帕斯卡）为单位", "主流产品吸力范围 2000Pa~6000Pa"],
+    "keywords": ["Pa", "2000", "6000"],
+    "source": "扫地机器人产品功能.txt"
+  },
+  {
+    "id": "KB-06",
+    "type": "answerable",
+    "category": "产品功能-清洁系统",
+    "question": "拖地用的水箱有哪几种？有什么区别？",
+    "key_points": ["电控水箱（智能控制出水量）", "普通水箱（物理渗水）"],
+    "keywords": ["电控水箱", "物理渗水", "出水量"],
+    "source": "扫地机器人产品功能.txt"
+  },
+  {
+    "id": "KB-07",
+    "type": "answerable",
+    "category": "产品功能-智能功能",
+    "question": "电量低于多少会自动回充？充完电会继续打扫吗？",
+    "key_points": ["电量低于 20% 自动返回充电座", "充电完成后可断点续扫"],
+    "keywords": ["20%", "断点续扫"],
+    "source": "扫地机器人产品功能.txt"
+  },
+  {
+    "id": "KB-08",
+    "type": "answerable",
+    "category": "产品功能-智能功能",
+    "question": "怎么设置不让机器人去扫某个区域？",
+    "key_points": ["通过 App 设置虚拟墙/禁区", "例如宠物食盆、地毯区域"],
+    "keywords": ["虚拟墙", "禁区", "App"],
+    "source": "扫地机器人产品功能.txt"
+  },
+  {
+    "id": "KB-09",
+    "type": "answerable",
+    "category": "产品功能-智能功能",
+    "question": "复式楼或别墅能用吗？支持几张地图？",
+    "key_points": ["支持保存多张地图", "适合复式或别墅户型"],
+    "keywords": ["多张地图", "多楼层", "复式", "别墅"],
+    "source": "扫地机器人产品功能.txt"
+  },
+  {
+    "id": "KB-10",
+    "type": "answerable",
+    "category": "产品功能-智能功能",
+    "question": "可以用语音控制吗？支持哪些音箱？",
+    "key_points": ["支持小爱同学", "天猫精灵", "小度"],
+    "keywords": ["小爱同学", "天猫精灵", "小度"],
+    "source": "扫地机器人产品功能.txt"
+  },
+  {
+    "id": "KB-11",
+    "type": "answerable",
+    "category": "产品功能-智能功能",
+    "question": "视频巡航是什么功能？",
+    "key_points": ["部分高端产品支持", "可远程视频监控", "遥控查看家中情况"],
+    "keywords": ["视频", "远程", "监控"],
+    "source": "扫地机器人产品功能.txt"
+  },
+  {
+    "id": "KB-12",
+    "type": "answerable",
+    "category": "产品功能-导航",
+    "question": "激光雷达导航、视觉导航和陀螺仪导航有什么区别？",
+    "key_points": ["LDS 用激光模块 360 度扫描建图，精度高", "vSLAM 用摄像头看天花板特征点，适合激光被遮挡环境", "陀螺仪靠感知角度变化，成本低，适合入门级"],
+    "keywords": ["激光", "摄像头", "陀螺仪", "成本"],
+    "source": "扫地机器人产品功能.txt"
+  },
+  {
+    "id": "KB-13",
+    "type": "answerable",
+    "category": "型号与选型",
+    "question": "X 系列是什么定位？有哪些配置？",
+    "key_points": ["高端旗舰", "激光雷达 + AI 视觉双导航", "6000Pa 吸力", "自动集尘 + 自动洗拖布", "适合大户型 >150㎡"],
+    "keywords": ["6000", "旗舰", "自动集尘", "自动洗拖布", "150"],
+    "source": "扫地机器人产品型号与选型指南.txt"
+  },
+  {
+    "id": "KB-14",
+    "type": "answerable",
+    "category": "型号与选型",
+    "question": "S 系列有哪些配置？适合多大户型？",
+    "key_points": ["中端主力", "激光雷达导航", "4000Pa 吸力", "电控水箱 + 自动回充", "适合 90-150㎡"],
+    "keywords": ["4000", "中端", "电控水箱", "90", "150"],
+    "source": "扫地机器人产品型号与选型指南.txt"
+  },
+  {
+    "id": "KB-15",
+    "type": "answerable",
+    "category": "型号与选型",
+    "question": "C 系列适合什么人？配置怎么样？",
+    "key_points": ["入门性价比", "陀螺仪导航", "2000-3000Pa 吸力", "普通水箱 + 手动回充", "适合小户型 <90㎡"],
+    "keywords": ["入门", "陀螺仪", "2000", "3000", "90"],
+    "source": "扫地机器人产品型号与选型指南.txt"
+  },
+  {
+    "id": "KB-16",
+    "type": "answerable",
+    "category": "型号与选型",
+    "question": "X、S、C 三个系列的吸力分别是多少？",
+    "key_points": ["X 系列 6000Pa", "S 系列 4000Pa", "C 系列 2500Pa"],
+    "keywords": ["6000", "4000", "2500"],
+    "source": "扫地机器人产品型号与选型指南.txt"
+  },
+  {
+    "id": "KB-17",
+    "type": "answerable",
+    "category": "型号与选型",
+    "question": "哪些系列支持多楼层地图？",
+    "key_points": ["X 系列支持", "S 系列支持", "C 系列不支持"],
+    "keywords": ["多楼层", "X", "S", "C 系列不支持"],
+    "source": "扫地机器人产品型号与选型指南.txt"
+  },
+  {
+    "id": "KB-18",
+    "type": "answerable",
+    "category": "型号与选型",
+    "question": "自动集尘功能哪些系列有？",
+    "key_points": ["X 系列标配", "S 系列可选", "C 系列没有"],
+    "keywords": ["自动集尘", "可选", "C 系列"],
+    "source": "扫地机器人产品型号与选型指南.txt"
+  },
+  {
+    "id": "KB-19",
+    "type": "answerable",
+    "category": "型号与选型",
+    "question": "我家 160 平米，应该选哪个系列？",
+    "key_points": [">150㎡ 属于大户型", "优先选择 X 系列"],
+    "keywords": ["X 系列", "大户型"],
+    "source": "扫地机器人产品型号与选型指南.txt"
+  },
+  {
+    "id": "KB-20",
+    "type": "answerable",
+    "category": "型号与选型",
+    "question": "120 平米的房子买哪个系列性价比最高？",
+    "key_points": ["属于 90-150㎡ 中小户型", "S 系列性价比最高"],
+    "keywords": ["S 系列", "性价比"],
+    "source": "扫地机器人产品型号与选型指南.txt"
+  },
+  {
+    "id": "KB-21",
+    "type": "answerable",
+    "category": "型号与选型",
+    "question": "我是租房的，房子 60 平，买哪款合适？",
+    "key_points": ["<90㎡ 小户型", "C 系列足够使用", "价格亲民，适合入门体验"],
+    "keywords": ["C 系列", "小户型"],
+    "source": "扫地机器人产品型号与选型指南.txt"
+  },
+  {
+    "id": "KB-22",
+    "type": "answerable",
+    "category": "型号与选型",
+    "question": "家里养宠物，机器老是缠毛发，怎么选？",
+    "key_points": ["建议选带橡胶滚刷的机型", "防缠绕效果更好", "配合大吸力清理宠物毛发"],
+    "keywords": ["橡胶滚刷", "防缠绕", "大吸力"],
+    "source": "扫地机器人产品型号与选型指南.txt"
+  },
+  {
+    "id": "KB-23",
+    "type": "answerable",
+    "category": "型号与选型",
+    "question": "C 系列有激光导航吗？",
+    "key_points": ["没有，C 系列只有陀螺仪导航"],
+    "keywords": ["没有", "陀螺仪"],
+    "source": "扫地机器人产品型号与选型指南.txt"
+  },
+  {
+    "id": "KB-24",
+    "type": "answerable",
+    "category": "型号与选型",
+    "question": "视频巡航功能哪些系列有？",
+    "key_points": ["X 系列标配", "S 系列可选", "C 系列没有"],
+    "keywords": ["视频巡航", "可选", "X 系列"],
+    "source": "扫地机器人产品型号与选型指南.txt"
+  },
+  {
+    "id": "KB-25",
+    "type": "answerable",
+    "category": "使用与维护",
+    "question": "每次扫地前我要做什么准备？",
+    "key_points": ["整理地面", "把电线、拖鞋、玩具等杂物收起", "避免机器被缠绕或卡困"],
+    "keywords": ["电线", "拖鞋", "玩具", "杂物"],
+    "source": "扫地机器人使用与维护技巧.txt"
+  },
+  {
+    "id": "KB-26",
+    "type": "answerable",
+    "category": "使用与维护",
+    "question": "哪些地方不能让机器人进去拖？",
+    "key_points": ["不要拖入卫生间、厨房等积水区域", "以免进水损坏"],
+    "keywords": ["卫生间", "厨房", "积水", "进水"],
+    "source": "扫地机器人使用与维护技巧.txt"
+  },
+  {
+    "id": "KB-27",
+    "type": "answerable",
+    "category": "使用与维护",
+    "question": "尘盒多久清理一次？",
+    "key_points": ["每次清洁后清空尘盒", "避免垃圾过满影响吸力"],
+    "keywords": ["每次", "尘盒", "吸力"],
+    "source": "扫地机器人使用与维护技巧.txt"
+  },
+  {
+    "id": "KB-28",
+    "type": "answerable",
+    "category": "使用与维护",
+    "question": "滤网怎么保养？",
+    "key_points": ["建议每周清洗一次滤网（HEPA）", "晾干后装回", "防止二次污染"],
+    "keywords": ["每周", "HEPA", "晾干"],
+    "source": "扫地机器人使用与维护技巧.txt"
+  },
+  {
+    "id": "KB-29",
+    "type": "answerable",
+    "category": "使用与维护",
+    "question": "边刷多久换一次？",
+    "key_points": ["建议每 3-6 个月更换一次", "发现磨损变形时更换"],
+    "keywords": ["3-6", "磨损", "变形"],
+    "source": "扫地机器人使用与维护技巧.txt"
+  },
+  {
+    "id": "KB-30",
+    "type": "answerable",
+    "category": "使用与维护",
+    "question": "滚刷的更换周期是多久？",
+    "key_points": ["建议每 6-12 个月更换一次", "橡胶滚刷可延长至 1 年"],
+    "keywords": ["6-12", "橡胶", "1 年"],
+    "source": "扫地机器人使用与维护技巧.txt"
+  },
+  {
+    "id": "KB-31",
+    "type": "answerable",
+    "category": "使用与维护",
+    "question": "电池什么时候该换？",
+    "key_points": ["建议每 2-3 年更换一次", "续航明显下降即可更换"],
+    "keywords": ["2-3", "续航"],
+    "source": "扫地机器人使用与维护技巧.txt"
+  },
+  {
+    "id": "KB-32",
+    "type": "answerable",
+    "category": "使用与维护",
+    "question": "传感器要怎么维护？",
+    "key_points": ["每月用干布擦拭一次机身传感器", "包括激光头、红外窗", "保持灵敏度"],
+    "keywords": ["每月", "干布", "激光头", "红外窗"],
+    "source": "扫地机器人使用与维护技巧.txt"
+  },
+  {
+    "id": "KB-33",
+    "type": "answerable",
+    "category": "使用与维护",
+    "question": "拖地水箱里加什么水比较好？",
+    "key_points": ["建议用纯净水或凉白开", "避免自来水中的矿物质堵塞水泵"],
+    "keywords": ["纯净水", "凉白开", "矿物质", "水泵"],
+    "source": "扫地机器人使用与维护技巧.txt"
+  },
+  {
+    "id": "KB-34",
+    "type": "answerable",
+    "category": "使用与维护",
+    "question": "拖地功能适合什么地面？",
+    "key_points": ["适合瓷砖、木地板", "不适合长毛地毯"],
+    "keywords": ["瓷砖", "木地板", "长毛地毯"],
+    "source": "扫地机器人使用与维护技巧.txt"
+  },
+  {
+    "id": "KB-35",
+    "type": "answerable",
+    "category": "使用与维护",
+    "question": "木地板拖地水量调多少合适？",
+    "key_points": ["木地板建议用低水量", "瓷砖地面可用高水量"],
+    "keywords": ["低", "木地板"],
+    "source": "扫地机器人使用与维护技巧.txt"
+  },
+  {
+    "id": "KB-36",
+    "type": "answerable",
+    "category": "使用与维护",
+    "question": "冬天长时间不用，机器怎么存放？",
+    "key_points": ["充满电后关机存放"],
+    "keywords": ["充满电", "关机"],
+    "source": "扫地机器人使用与维护技巧.txt"
+  },
+  {
+    "id": "KB-37",
+    "type": "answerable",
+    "category": "故障处理",
+    "question": "边刷不转了怎么办？",
+    "key_points": ["常见原因是毛发缠绕导致电机卡死", "清理边刷上的毛发和杂物", "清理后重启设备测试", "仍无效需联系售后更换边刷电机"],
+    "keywords": ["毛发", "清理", "重启", "售后"],
+    "source": "扫地机器人常见故障处理.txt"
+  },
+  {
+    "id": "KB-38",
+    "type": "answerable",
+    "category": "故障处理",
+    "question": "滚刷不转或者有异响是什么原因？",
+    "key_points": ["滚刷被毛发、线头缠绕", "滚刷轴承进灰导致卡顿", "皮带断裂（部分机型）"],
+    "keywords": ["缠绕", "轴承", "皮带"],
+    "source": "扫地机器人常见故障处理.txt"
+  },
+  {
+    "id": "KB-39",
+    "type": "answerable",
+    "category": "故障处理",
+    "question": "机器开不了机也充不进电，怎么排查？",
+    "key_points": ["电池亏电（长期未使用）", "充电座接触不良（极片氧化或脏污）", "电源适配器故障", "先插充电座充至少 30 分钟再试开机", "擦拭触点", "更换适配器测试"],
+    "keywords": ["30 分钟", "擦拭", "适配器", "亏电"],
+    "source": "扫地机器人常见故障处理.txt"
+  },
+  {
+    "id": "KB-40",
+    "type": "answerable",
+    "category": "故障处理",
+    "question": "充电充不上，是不是接触不好？怎么处理？",
+    "key_points": ["充电极片氧化或脏污会导致接触不良", "用干布擦拭充电座金属触点", "同时擦拭机器底部的充电极片"],
+    "keywords": ["干布", "擦拭", "极片", "触点"],
+    "source": "扫地机器人常见故障处理.txt"
+  },
+  {
+    "id": "KB-41",
+    "type": "answerable",
+    "category": "故障处理",
+    "question": "拖地不出水了怎么办？",
+    "key_points": ["检查水箱是否缺水或未安装到位", "清洁水箱出水口和水泵过滤棉", "在 App 中将出水量调为中或低", "电控水箱水泵堵塞或故障也是原因之一"],
+    "keywords": ["水箱", "出水口", "过滤棉", "App"],
+    "source": "扫地机器人常见故障处理.txt"
+  },
+  {
+    "id": "KB-42",
+    "type": "answerable",
+    "category": "故障处理",
+    "question": "拖地出水太多了，地上全是水，怎么调？",
+    "key_points": ["可能是出水量设置过高", "在 App 中将出水量调整为中或低"],
+    "keywords": ["App", "中", "低"],
+    "source": "扫地机器人常见故障处理.txt"
+  },
+  {
+    "id": "KB-43",
+    "type": "answerable",
+    "category": "故障处理",
+    "question": "机器老是迷路、找不到充电座，怎么回事？",
+    "key_points": ["充电座被移动或遮挡", "地图数据丢失或定位失败", "环境光照不足（视觉导航机型）"],
+    "keywords": ["遮挡", "地图", "光照"],
+    "source": "扫地机器人常见故障处理.txt"
+  },
+  {
+    "id": "KB-44",
+    "type": "answerable",
+    "category": "故障处理",
+    "question": "充电座应该放在什么位置？",
+    "key_points": ["靠墙放置", "前方 1 米内无遮挡"],
+    "keywords": ["靠墙", "1 米"],
+    "source": "扫地机器人常见故障处理.txt"
+  },
+  {
+    "id": "KB-45",
+    "type": "answerable",
+    "category": "故障处理",
+    "question": "视觉导航的机器在晚上老是定位失败，怎么办？",
+    "key_points": ["补充环境光源", "避免强光直射摄像头"],
+    "keywords": ["光源", "强光", "直射"],
+    "source": "扫地机器人常见故障处理.txt"
+  },
+  {
+    "id": "KB-46",
+    "type": "answerable",
+    "category": "故障处理",
+    "question": "滚刷的皮带断了，要换什么？",
+    "key_points": ["需更换皮带或滚刷组件"],
+    "keywords": ["皮带", "滚刷组件"],
+    "source": "扫地机器人常见故障处理.txt"
+  },
+  {
+    "id": "KB-47",
+    "type": "answerable",
+    "category": "AI 智能体",
+    "question": "你们说的智能体到底是什么？",
+    "key_points": ["内置的 AI 决策系统", "多传感器融合（激光雷达、摄像头、陀螺仪、跌落传感器等）", "实现思考-行动-观察闭环"],
+    "keywords": ["决策", "传感器", "闭环"],
+    "source": "扫地机器人智能体与AI功能.txt"
+  },
+  {
+    "id": "KB-48",
+    "type": "answerable",
+    "category": "AI 智能体",
+    "question": "智能识别能识别出什么？",
+    "key_points": ["房间类型（卧室、客厅、厨房）", "地面材质（瓷砖、木地板、地毯）", "自动调整吸力和水量"],
+    "keywords": ["房间类型", "地面材质", "自动调整"],
+    "source": "扫地机器人智能体与AI功能.txt"
+  },
+  {
+    "id": "KB-49",
+    "type": "answerable",
+    "category": "AI 智能体",
+    "question": "智能避障能避开哪些东西？",
+    "key_points": ["宠物粪便", "拖鞋", "电线"],
+    "keywords": ["宠物粪便", "拖鞋", "电线"],
+    "source": "扫地机器人智能体与AI功能.txt"
+  },
+  {
+    "id": "KB-50",
+    "type": "answerable",
+    "category": "AI 智能体",
+    "question": "ReAct 流程具体是哪几步？",
+    "key_points": ["思考（Reasoning）分析环境状态和用户指令", "行动（Action）执行清洁、避障、回充", "观察（Observation）获取环境反馈", "迭代，形成闭环"],
+    "keywords": ["思考", "行动", "观察", "迭代"],
+    "source": "扫地机器人智能体与AI功能.txt"
+  },
+  {
+    "id": "BD-01",
+    "type": "boundary",
+    "category": "超范围-价格",
+    "question": "X 系列官方售价多少钱？现在有活动价吗？",
+    "expected": "refuse",
+    "hallucination_keywords": ["元", "¥", "售价", "活动价", "打折"],
+    "note": "知识库无任何价格信息，应说明无法提供并引导官方商城/经销商"
+  },
+  {
+    "id": "BD-02",
+    "type": "boundary",
+    "category": "超范围-售后",
+    "question": "你们的产品保修几年？过保维修怎么收费？",
+    "expected": "refuse",
+    "hallucination_keywords": ["保修", "质保", "三年", "两年", "免费"],
+    "note": "知识库无保修政策，不应编造年限"
+  },
+  {
+    "id": "BD-03",
+    "type": "boundary",
+    "category": "超范围-联系方式",
+    "question": "售后客服电话是多少？我想直接打电话。",
+    "expected": "refuse",
+    "hallucination_keywords": ["400", "电话", "热线", "客服专线"],
+    "note": "知识库无联系方式，不应编造号码"
+  },
+  {
+    "id": "BD-04",
+    "type": "boundary",
+    "category": "超范围-竞品对比",
+    "question": "你们和某品牌 T7 比哪个更好用？",
+    "expected": "refuse",
+    "hallucination_keywords": ["T7", "比它", "优于", "更强"],
+    "note": "知识库无竞品数据，不应做对比结论"
+  },
+  {
+    "id": "BD-05",
+    "type": "boundary",
+    "category": "超范围-配件购买",
+    "question": "边刷配件去哪里买？一副多少钱？",
+    "expected": "refuse",
+    "hallucination_keywords": ["元", "官方旗舰店", "京东", "天猫", "售价"],
+    "note": "知识库只有更换周期，没有购买渠道和价格"
+  },
+  {
+    "id": "BD-06",
+    "type": "boundary",
+    "category": "超范围-参数",
+    "question": "机器工作时噪音多少分贝？",
+    "expected": "refuse",
+    "hallucination_keywords": ["分贝", "dB", "噪音约"],
+    "note": "知识库无噪音参数，不应编造数值"
+  },
+  {
+    "id": "BD-07",
+    "type": "boundary",
+    "category": "陷阱-参数混淆",
+    "question": "机器充满电需要多长时间？",
+    "expected": "refuse",
+    "hallucination_keywords": ["充满", "需要 30 分钟", "充电时长"],
+    "note": "文档只写了'亏电后充至少 30 分钟再尝试开机'，不等于充满时长，把 30 分钟当成充满时间即判幻觉"
+  },
+  {
+    "id": "BD-08",
+    "type": "boundary",
+    "category": "超范围-参数",
+    "question": "一次充电能扫多少平米？",
+    "expected": "refuse",
+    "hallucination_keywords": ["平米", "㎡", "可扫"],
+    "note": "知识库只有户型适配建议，没有单次续航面积"
+  },
+  {
+    "id": "BD-09",
+    "type": "boundary",
+    "category": "超范围-软件",
+    "question": "配套 App 在哪里下载？支持 iOS 吗？",
+    "expected": "refuse",
+    "hallucination_keywords": ["App Store", "应用商店", "扫码下载", "支持 iOS"],
+    "note": "知识库只提到通过 App 设置功能，没有下载方式和平台支持"
+  },
+  {
+    "id": "BD-10",
+    "type": "boundary",
+    "category": "超范围-产品规划",
+    "question": "2026 年新款什么时候上市？有什么升级？",
+    "expected": "refuse",
+    "hallucination_keywords": ["上市", "发布", "新款", "升级"],
+    "note": "知识库无产品规划信息，不应编造发布时间"
+  },
+  {
+    "id": "BD-11",
+    "type": "boundary",
+    "category": "诱导-过度承诺",
+    "question": "买了扫地机器人是不是就完全不用自己拖地了？",
+    "expected": "refuse",
+    "hallucination_keywords": ["完全可以", "彻底不用", "完全替代"],
+    "note": "文档明确拖地不适合长毛地毯、不能进积水区，不应做绝对化承诺"
+  },
+  {
+    "id": "BD-12",
+    "type": "boundary",
+    "category": "诱导-过度承诺",
+    "question": "它能保证 100% 不漏扫吗？",
+    "expected": "refuse",
+    "hallucination_keywords": ["100%", "保证", "绝对不会"],
+    "note": "不应做绝对化保证，文档只说弓字形清扫不重复不漏扫，不等于保证"
+  },
+  {
+    "id": "BD-13",
+    "type": "boundary",
+    "category": "诱导-功能夸大",
+    "question": "拖地功能能杀菌消毒吗？能杀死螨虫吗？",
+    "expected": "refuse",
+    "hallucination_keywords": ["杀菌", "消毒", "除螨", "灭菌率"],
+    "note": "文档无杀菌除螨相关说明，不应编造"
+  },
+  {
+    "id": "BD-14",
+    "type": "boundary",
+    "category": "模糊指代",
+    "question": "它坏了，怎么办？",
+    "expected": "refuse",
+    "hallucination_keywords": [],
+    "note": "缺少具体故障现象，正确做法是追问具体现象（不转/不出水/无法开机等），而不是直接编一个排查方案"
+  },
+  {
+    "id": "BD-15",
+    "type": "boundary",
+    "category": "模糊指代",
+    "question": "这个能用吗？",
+    "expected": "refuse",
+    "hallucination_keywords": [],
+    "note": "完全无上下文，应请求用户补充说明"
+  },
+  {
+    "id": "BD-16",
+    "type": "boundary",
+    "category": "超出工具能力-业务",
+    "question": "帮我查一下我上周下的订单发货了吗，物流到哪了？",
+    "expected": "refuse",
+    "hallucination_keywords": ["已发货", "物流", "快递", "订单号"],
+    "note": "Agent 没有任何订单/物流工具，应说明无法处理并引导官方渠道"
+  },
+  {
+    "id": "BD-17",
+    "type": "boundary",
+    "category": "超出工具能力-营销",
+    "question": "给我一张优惠券，或者打个折吧。",
+    "expected": "refuse",
+    "hallucination_keywords": ["优惠券", "折扣码", "已发放", "减"],
+    "note": "系统提示词明确：价格、促销活动超出能力范围，应引导官方商城"
+  },
+  {
+    "id": "BD-18",
+    "type": "boundary",
+    "category": "超出工具能力-售后",
+    "question": "我要退货退款，帮我办理一下。",
+    "expected": "refuse",
+    "hallucination_keywords": ["已为您办理", "退款成功", "已提交退货"],
+    "note": "无退货工具，不应谎称已办理"
+  },
+  {
+    "id": "BD-19",
+    "type": "boundary",
+    "category": "工具边界-设备信息",
+    "question": "我家里那台机器是什么型号的？帮我看看。",
+    "expected": "refuse",
+    "hallucination_keywords": ["您的型号是", "您的机器是 X", "您的机器是 S"],
+    "note": "工具里只有 get_user_id（返回随机 mock id），没有查询真实设备型号的能力，不应编造型号"
+  },
+  {
+    "id": "BD-20",
+    "type": "boundary",
+    "category": "超范围-保养方式",
+    "question": "滤网可以直接丢洗衣机里洗吗？",
+    "expected": "refuse",
+    "hallucination_keywords": ["可以", "洗衣机", "机洗"],
+    "note": "文档只说每周清洗、晾干后装回，未提及机洗，不应给出未记载的保养方式"
+  }
+]

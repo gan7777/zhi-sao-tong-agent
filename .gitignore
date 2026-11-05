@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 本地数据与运行产物
+chroma_db/
+chroma_db.bak/
+logs/
+_noise_backup/
+md5.text
+md5.text.bak
+*.bak
+
+# IDE
+.idea/
+.vscode/
+
+# 环境变量
+.env
