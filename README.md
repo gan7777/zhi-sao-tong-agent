@@ -86,3 +86,7 @@ python eval/run_eval.py --only KB-08,KB-18 --out raw_results_subset.json     # �
 ```
 
 > 说明：`chroma_db/`（本地向量库）与 `logs/` 不入库，首次运行时自动构建。
+
+## License
+
+[MIT](LICENSE)
