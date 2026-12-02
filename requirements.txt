@@ -1,0 +1,29 @@
+# 智扫通部署依赖（2026-12-02 依 import 全量梳理生成）
+# 运行入口：app.py（Streamlit UI，部署用）；service.py（FastAPI API，备用）
+# 建库入口：python rag/vector_store.py（首次部署需执行一次，用 data/ 语料重建 chroma_db）
+# 密钥：环境变量 DASHSCOPE_API_KEY（ChatTongyi / DashScopeEmbeddings 默认读取）
+
+# UI 与 API 双入口
+streamlit==1.45.1
+fastapi>=0.115
+uvicorn>=0.34
+
+# Agent 与模型接入（langchain.agents.create_agent 为 1.x API）
+langchain>=1.0
+langchain-community>=0.3
+langchain-core>=0.3
+langchain-text-splitters>=0.3
+langgraph>=0.2
+dashscope>=1.20
+
+# 向量库与检索
+langchain-chroma>=0.2
+chromadb>=0.6
+rank-bm25>=0.2.2
+jieba>=0.42
+
+# 基础
+pydantic>=2
+PyYAML>=6
+python-dotenv>=1.0
+pymupdf4llm>=0.0.17

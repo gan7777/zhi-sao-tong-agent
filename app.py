@@ -1,8 +1,21 @@
 import streamlit as st
-from agent.react_agent import ReactAgent
 
 # 设置页面标题和图标（这会覆盖浏览器标签和标题栏）
 st.set_page_config(page_title="智扫通机器人智能客服", page_icon="🤖")
+
+# 云端部署兜底：向量库不存在时首次启动自动构建
+# （load_document 按 MD5 去重幂等；本地已有 chroma_db 时此分支直接跳过）
+from pathlib import Path
+from util.config_handler import chroma_conf
+from util.path_tool import get_abs_path
+
+if not Path(get_abs_path(chroma_conf["persist_directory"])).exists():
+    st.info("首次启动：正在构建向量知识库（约需数十秒）…")
+    from rag.vector_store import VectorStoreService
+    VectorStoreService().load_document()
+    st.rerun()
+
+from agent.react_agent import ReactAgent
 st.title("智扫通机器人智能客服")
 st.divider()
 

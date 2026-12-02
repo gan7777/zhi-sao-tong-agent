@@ -74,7 +74,9 @@ KB-22 把知识库里的"橡胶滚刷"说成"胶毛一体/锯齿状"；KB-50 仍
 # 1. 安装依赖并配置 DashScope API Key（走环境变量，不入库）
 export DASHSCOPE_API_KEY=sk-your-api-key
 
-# 2. 构建向量库（首次运行）
+# 2. 构建向量库（首次运行，从 data/ 语料重建 chroma_db）
+python rag/vector_store.py
+
 # 3. 启动前端
 streamlit run app.py
 
@@ -86,6 +88,22 @@ python eval/run_eval.py --only KB-08,KB-18 --out raw_results_subset.json     # �
 ```
 
 > 说明：`chroma_db/`（本地向量库）与 `logs/` 不入库，首次运行时自动构建。
+
+## 在线部署（Streamlit Community Cloud）
+
+仓库已含 `requirements.txt`，可直接一键部署：
+
+1. Fork / 推送本仓库到 GitHub
+2. 在 [share.streamlit.io](https://share.streamlit.io) 用 GitHub 账号登录 → New app → 选仓库、分支 `main`、主文件 `app.py`
+3. 在 App Settings → Secrets 中配置（环境变量方式注入，不落盘）：
+
+   ```toml
+   DASHSCOPE_API_KEY = "sk-your-api-key"
+   ```
+
+4. 部署完成后 Streamlit 会自动执行 `requirements.txt` 安装；向量库在首次请求触发检索前，需在云端重建一次——最简单的方式是在 Secrets 临时无额外操作，直接用 Streamlit Cloud 的终端不可用，可改为本地构建后临时入库 `chroma_db/`，或在 `app.py` 启动时调用一次 `VectorStoreService().load_document()`（幂等，MD5 去重保证只增量加载）
+
+> 注意：免费层服务器在海外，调用 DashScope 国内端点延迟增加约 200-300ms，功能不受影响。
 
 ## License
 
