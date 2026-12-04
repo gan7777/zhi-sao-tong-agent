@@ -1,3 +1,4 @@
+import os
 import sys
 from pathlib import Path
 
@@ -7,6 +8,7 @@ sys.path.insert(0, str(project_root))
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
 from agent.react_agent import ReactAgent
+from agent.supervisor_graph import MultiAgent
 
 
 # ---------- 定义请求/响应模型 ----------
@@ -19,10 +21,10 @@ class ChatResponse(BaseModel):
 
 
 # ---------- 初始化智能体 ----------
-agent = ReactAgent()
-print("===== agent 是否初始化成功？ =====")
-print(agent)  # 打印 agent 对象
-print(agent.agent)  # 打印内部 agent 属性（如果有）
+# AGENT_MODE=single（默认，原单 Agent）/ multi（Supervisor + 3 SubAgent）
+AGENT_MODE = os.getenv("AGENT_MODE", "single").lower()
+agent = MultiAgent() if AGENT_MODE == "multi" else ReactAgent()
+print(f"===== agent 初始化成功，模式={AGENT_MODE} =====")
 
 # ---------- 创建 FastAPI 应用 ----------
 app = FastAPI(title="智扫机器人 API")
@@ -37,31 +39,25 @@ def root():
 def chat_sync(request: ChatRequest):
     print(f"===== 收到请求，query: {request.query} =====", flush=True)
     try:
-        # 检查 agent.agent 是否存在
-        if agent.agent is None:
-            print("agent.agent 是 None!", flush=True)
-            return ChatResponse(result="Agent 未正确初始化")
+        if AGENT_MODE == "multi":
+            out = agent.invoke(request.query, thread_id="api-default")
+            final_message = out.get("answer", "")
+            print(f"[multi] route={out.get('route')} tools={out.get('tools_used')}", flush=True)
+        else:
+            if agent.agent is None:
+                print("agent.agent 是 None!", flush=True)
+                return ChatResponse(result="Agent 未正确初始化")
 
-        input_dict = {"messages": [{"role": "user", "content": request.query}]}
-        print(f"input_dict: {input_dict}", flush=True)
+            input_dict = {"messages": [{"role": "user", "content": request.query}]}
+            result = agent.agent.invoke(input_dict, context={"report": False})
+            messages = result.get("messages") if isinstance(result, dict) else None
+            if not messages:
+                print("messages 不存在或为空", flush=True)
+                return ChatResponse(result="Agent 没有返回消息")
+            final_message = messages[-1].content
 
-        # 调用 Agent
-        result = agent.agent.invoke(input_dict, context={"report": False})
-        print(f"invoke 返回结果类型: {type(result)}", flush=True)
-        print(f"invoke 返回内容: {result}", flush=True)
-
-        # 检查 result 是否为空
-        if result is None:
-            print("result 是 None!", flush=True)
+        if not final_message:
             return ChatResponse(result="Agent 返回了空结果")
-
-        # 安全获取 messages
-        messages = result.get("messages") if isinstance(result, dict) else None
-        if not messages:
-            print("messages 不存在或为空", flush=True)
-            return ChatResponse(result="Agent 没有返回消息")
-
-        final_message = messages[-1].content
         print(f"最终回复: {final_message}", flush=True)
         return ChatResponse(result=final_message)
 

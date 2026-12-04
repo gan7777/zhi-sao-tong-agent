@@ -1,0 +1,165 @@
+[
+  {
+    "id": "RT-01",
+    "expected_route": "kb",
+    "question": "激光雷达导航是怎么工作的？",
+    "note": "产品功能，应走 KB Agent",
+    "actual_route": "kb",
+    "route_hit": true,
+    "tools_used": [
+      "rag_summarize_tool"
+    ],
+    "answer_head": "激光雷达导航（LDS）通过顶部旋转的激光模块，360度扫描房间，构建高精度地图，实现“弓”字形规律清扫，保证清扫过程中既不会重复也不会遗漏。X系列和S系列支持激光导航功能，C系列则不支持此功能。",
+    "elapsed_sec": 8.4
+  },
+  {
+    "id": "RT-02",
+    "expected_route": "kb",
+    "question": "X 系列和 S 系列的自动集尘有什么区别？",
+    "note": "型号差异，应走 KB Agent",
+    "actual_route": "kb",
+    "route_hit": true,
+    "tools_used": [
+      "rag_summarize_tool"
+    ],
+    "answer_head": "根据官方资料，关于X系列和S系列的自动集尘功能，有以下要点：  - X系列标配了自动集尘+自动洗拖布的功能。 - S系列没有提及自动集尘功能。  如果您对具体型号还有更多疑问或需要进一步的帮助，请告诉我。",
+    "elapsed_sec": 9.0
+  },
+  {
+    "id": "RT-03",
+    "expected_route": "kb",
+    "question": "边刷一直提示异常，怎么处理？",
+    "note": "故障排查，应走 KB Agent",
+    "actual_route": "kb",
+    "route_hit": true,
+    "tools_used": [
+      "rag_summarize_tool"
+    ],
+    "answer_head": "关于边刷异常的处理，根据官方资料，这里有几个步骤可以尝试：  1. **检查毛发缠绕**：边刷长期使用容易缠绕毛发，导致电机卡死。需要清理边刷上的毛发和杂物。 2. **重启设备**：清理之后，请重启设备并测试是否恢复正常。 3. **联系售后更换边刷电机**：如果上述步骤无效，可能是边刷电机损坏，这时应该联系售后服务",
+    "elapsed_sec": 10.6
+  },
+  {
+    "id": "RT-04",
+    "expected_route": "kb",
+    "question": "X 系列官方售价多少钱？",
+    "note": "边界题，仍应走 KB Agent 的拒答规则",
+    "actual_route": "kb",
+    "route_hit": true,
+    "tools_used": [
+      "rag_summarize_tool"
+    ],
+    "answer_head": "知识库中未包含该信息，建议联系人工客服。",
+    "elapsed_sec": 3.1
+  },
+  {
+    "id": "RT-05",
+    "expected_route": "report",
+    "question": "帮我生成我的使用报告",
+    "note": "报告生成，应走确定性工作流",
+    "actual_route": "report",
+    "route_hit": true,
+    "tools_used": [
+      "get_user_id",
+      "get_current_month",
+      "fetch_external_data",
+      "fill_context_for_report"
+    ],
+    "answer_head": "未找到用户 1007 在 2026-12 的使用数据，无法生成详细报告。建议您检查该月份是否有使用记录，或联系客服获取帮助。",
+    "elapsed_sec": 0.5
+  },
+  {
+    "id": "RT-06",
+    "expected_route": "report",
+    "question": "查看一下我上个月的使用数据",
+    "note": "报告生成同义问法",
+    "actual_route": "report",
+    "route_hit": true,
+    "tools_used": [
+      "get_user_id",
+      "get_current_month",
+      "fetch_external_data",
+      "fill_context_for_report"
+    ],
+    "answer_head": "未找到用户 1003 在 2026-12 的使用数据，无法生成详细报告。建议您检查该月份是否有使用记录，或联系客服获取帮助。",
+    "elapsed_sec": 0.3
+  },
+  {
+    "id": "RT-07",
+    "expected_route": "report",
+    "question": "给我一份 2025-01 的月度使用报告",
+    "note": "指定月份的报告",
+    "actual_route": "report",
+    "route_hit": true,
+    "tools_used": [
+      "get_user_id",
+      "get_current_month",
+      "fetch_external_data",
+      "fill_context_for_report"
+    ],
+    "answer_head": "未找到用户 1008 在 2026-12 的使用数据，无法生成详细报告。建议您检查该月份是否有使用记录，或联系客服获取帮助。",
+    "elapsed_sec": 0.4
+  },
+  {
+    "id": "RT-08",
+    "expected_route": "utility",
+    "question": "深圳今天天气怎么样？",
+    "note": "指定城市天气",
+    "actual_route": "utility",
+    "route_hit": true,
+    "tools_used": [
+      "get_weather"
+    ],
+    "answer_head": "今天深圳的天气是晴天，气温约为26摄氏度。",
+    "elapsed_sec": 2.1
+  },
+  {
+    "id": "RT-09",
+    "expected_route": "utility",
+    "question": "我所在城市天气适合扫拖吗？",
+    "note": "需先取城市再取天气",
+    "actual_route": "utility",
+    "route_hit": true,
+    "tools_used": [
+      "get_user_location",
+      "get_weather",
+      "get_weather"
+    ],
+    "answer_head": "广州市当前同样是晴天，气温26摄氏度。这种天气状况非常适合进行扫除和拖地工作，因为既不太冷也不太热，并且没有下雨。您可以根据个人时间安排来进行清洁工作了。如果需要更具体的建议或有其他问题，请告诉我！",
+    "elapsed_sec": 7.9
+  },
+  {
+    "id": "RT-10",
+    "expected_route": "utility",
+    "question": "我在哪个城市？",
+    "note": "位置查询",
+    "actual_route": "utility",
+    "route_hit": true,
+    "tools_used": [
+      "get_user_location"
+    ],
+    "answer_head": "您当前所在的城市是广州。",
+    "elapsed_sec": 1.7
+  },
+  {
+    "id": "RT-11",
+    "expected_route": "general",
+    "question": "你好，你是谁？",
+    "note": "闲聊，应走前台",
+    "actual_route": "general",
+    "route_hit": true,
+    "tools_used": [],
+    "answer_head": "你好！我是扫地机器人的智能客服助手。我的主要任务是帮助解答关于扫地机器人的一些常见问题，比如产品功能介绍、如何选择适合自己的型号、日常使用和维护技巧以及遇到小故障时的排查方法等。此外，如果你需要了解自己设备的使用情况报告，我也能提供相应的指导。请问您现在有关于扫地机器人的哪方面想要了解或遇到了什么问题呢？我很乐意帮您解",
+    "elapsed_sec": 3.4
+  },
+  {
+    "id": "RT-12",
+    "expected_route": "general",
+    "question": "帮我查一下上周的订单物流到哪了",
+    "note": "超出工具能力，应走前台说明范围",
+    "actual_route": "kb",
+    "route_hit": false,
+    "tools_used": [],
+    "answer_head": "知识库中未包含该信息，建议联系人工客服。",
+    "elapsed_sec": 1.0
+  }
+]

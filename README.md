@@ -1,10 +1,12 @@
-# 智扫通 —— 基于 LangChain 的扫地机器人智能客服 Agent
+# 智扫通 —— 扫地机器人智能客服 Agent（单 Agent + 多 Agent 双模式）
 
-面向扫地机器人售后的智能客服系统：ReAct Agent 编排 7 个业务工具，RAG 检索产品知识库，并自建 70 条评测集对效果做量化验证——已跑完一轮「定位 → 修复 → 复测」闭环，**整体准确率 81.4% → 94.3%，幻觉 7 条 → 1 条**。
+面向扫地机器人售后的智能客服系统：保留 ReAct 单 Agent（7 工具）作为 baseline，新增 **Supervisor + 3 SubAgent** 多 Agent 编排；RAG 检索产品知识库，自建 70 条评测集 + 12 条路由评测集做量化验证——「定位 → 修复 → 复测」闭环后**整体准确率 81.4% → 94.3%，幻觉 7 条 → 1 条**。多 Agent 改造后同一套评测集人工复核口径仍是 **94.3%，与单 Agent 打平**（不夸大收益，详见第 5 节）。
 
 ## 技术栈
 
-Python 3.11 · LangChain（`create_agent`）· Chroma（向量库）· 通义千问 qwen-max + text-embedding-v4 · Streamlit
+Python 3.11 · LangChain（`create_agent`）· **LangGraph（StateGraph 编排 + Checkpointer）** · Chroma（向量库）· 通义千问 qwen-max + text-embedding-v4 · Streamlit
+
+通过环境变量 `AGENT_MODE=single|multi` 切换（默认 `single`，向后兼容）。
 
 ## 核心特性
 
@@ -18,6 +20,20 @@ Python 3.11 · LangChain（`create_agent`）· Chroma（向量库）· 通义千
 - `@wrap_tool_call`：工具调用环绕处理（日志与异常兜底）
 - `@before_model`：模型调用前注入运行时上下文
 - `@dynamic_prompt`：按 `runtime.context["report"]` 动态切换报告生成提示词
+
+### 2.5 多 Agent 编排（Supervisor + 3 SubAgent）
+`agent/supervisor_graph.py`：Supervisor 只做一次结构化路由（kb / report / utility / general），
+LangGraph `StateGraph` 编排，整图 `recursion_limit=15` 防止 Agent 之间来回踢皮球；
+`MemorySaver` 按 thread_id 做状态持久化与断点续跑。**上下文隔离**：SubAgent 只拿用户原始 query，
+不继承 Supervisor 的中间消息，State 里各分支只写自己的字段。
+
+- **kb**：KB Agent 只挂 `rag_summarize` 工具
+- **report**：确定性四步工作流（user_id → month → external_data → fill_report），不用 ReAct——
+  实测 qwen-max 会在一条消息里并行发 4 个 tool_call，后两步参数在前序结果返回前就编造了
+  （实测编成 `user123 / 2023-03`，真实是 `1004 / 2026-12`）。**需要动态决策的用 Agent，步骤固定的用工作流**
+- **utility**：只挂天气 / 定位工具；**general**：前台，说明服务范围不调工具
+
+12 条路由评测集验证四个分支：**11/12 = 91.7%**（kb 4/4、report 3/3、utility 3/3、general 1/2）。
 
 ### 3. RAG 知识库
 - 文档解析 → 200 字符切片（overlap 20）→ text-embedding-v4 向量化 → Chroma 入库
@@ -50,22 +66,48 @@ Python 3.11 · LangChain（`create_agent`）· Chroma（向量库）· 通义千
 k 从 3 调到 8、加 BM25 融合，关键词命中率都只从 0.900 到 0.920——
 说明知识库只有 22 个 chunk 时**召回早已饱和**，"topK 太小"并不是主要瓶颈。
 
+### 5. 多 Agent 改造对比（如实记录，不夸大）
+
+同一套 70 条题目、同一评分标准，多 Agent 版与单 Agent 基线对比：
+
+| 口径 | 单 Agent 基线 | 多 Agent（修正版） | 变化 |
+|---|---|---|---|
+| 脚本初筛准确率 | 90.0%（63/70） | 87.1%（61/70） | −2.9pp |
+| **人工复核准确率** | **94.3%（66/70）** | **94.3%（66/70）** | **打平** |
+| 幻觉条数（人工） | 1 | 2 | +1 |
+| 零工具调用 | 7 | 5 | −2 |
+| 路由调用 | 0 | 1.00 / 条 | 多 Agent 的额外成本 |
+
+脚本与人工口径差 2.9pp 是关键词匹配低估语义命中（KB-07"继续未完成清洁任务"=断点续扫、
+KB-08"App 禁区+宠物食盆地毯"两要点齐全但没出现"虚拟墙"原词），人工判定见 `eval/verdicts_multi_v2.json`。
+
+**结论**：KB 场景下多 Agent **打平**单 Agent，没有准确率收益，代价是每条多一次路由调用。
+它换来的是职责分离、另外三个分支的能力、可独立替换某个 Agent。
+如果业务只有知识库问答，单 Agent 更划算——**该不该上多 Agent 取决于任务是否需要分工，不是因为它时髦**。
+两轮原始结果保留在 `eval/raw_results_multi.json`（第一版提示词）与 `eval/raw_results_multi_v2.json`（修正版）。
+
 **仍未修复**（如实记录）：BD-09 先说"资料里没有"又补了一句"App 支持 iOS"（仍属幻觉）；
 KB-22 把知识库里的"橡胶滚刷"说成"胶毛一体/锯齿状"；KB-50 仍不触发检索；KB-35 只答了木地板没答瓷砖。
-下一步是输出侧事实校验（关键名词必须能在检索原文中找到）。详见 `eval/优化报告.md`。
+多 Agent 版另有 KB-26 偶发误判拒答、BD-12 出现"保证不漏扫"绝对化承诺。
+下一步是输出侧事实校验（关键名词必须能在检索原文中找到）。详见 `eval/优化报告.md` 与 `MULTI_AGENT_改造说明.md`。
 
 ## 项目结构
 
 ```
 ├── agent/                  # Agent 与 7 个工具定义
+│   ├── react_agent.py      # 单 Agent baseline（create_agent + 7 工具）
+│   ├── supervisor_graph.py # 多 Agent 编排（Supervisor + StateGraph + Checkpointer）
+│   ├── subagents.py        # 3 个 SubAgent 定义 + 报告确定性工作流
 │   └── tools/middleware.py # 三个自定义中间件
 ├── rag/                    # 解析 / 切片 / 向量检索 / 混合检索（hybrid_retriever.py）
 ├── model/                  # 模型工厂（qwen-max + embeddings）
 ├── config/                 # rag.yml / agent.yml / prompts.yml / chroma.yml
 ├── prompts/                # 提示词模板
 ├── data/                   # 产品知识库文档
-├── eval/                   # 70 条评测集 + 三套评测脚本 + 判定与优化报告
-└── app.py                  # Streamlit 前端
+├── eval/                   # 70 条评测集 + 12 条路由评测 + 评测脚本 + 判定与优化报告
+├── service.py              # FastAPI 接口（AGENT_MODE 切换）
+├── app.py                  # Streamlit 前端（AGENT_MODE 切换）
+└── MULTI_AGENT_改造说明.md  # 多 Agent 改造事实记录与面试口述稿
 ```
 
 ## 快速开始
@@ -77,13 +119,16 @@ export DASHSCOPE_API_KEY=sk-your-api-key
 # 2. 构建向量库（首次运行，从 data/ 语料重建 chroma_db）
 python rag/vector_store.py
 
-# 3. 启动前端
-streamlit run app.py
+# 3. 启动（single=单 Agent baseline / multi=多 Agent 编排）
+AGENT_MODE=single streamlit run app.py
+AGENT_MODE=multi  streamlit run app.py
 
 # 4. 评测
 python eval/eval_retrieval.py                                   # 纯检索层对比，不烧 token
-python eval/run_eval.py --fresh --out raw_results_v2.json       # 全量端到端（70 条，约 14 分钟）
-python eval/score_compare.py eval/raw_results.json eval/raw_results_v2.json   # 新旧对比
+python eval/run_eval.py --fresh --out raw_results_v2.json       # 单 Agent 全量（70 条，约 14 分钟）
+python eval/run_eval_multi.py --fresh --out raw_results_multi_v2.json  # 多 Agent 全量
+python eval/score_compare.py eval/raw_results_v2.json eval/raw_results_multi_v2.json
+python eval/run_routing_eval.py                                 # 12 条路由评测（验证四个分支）
 python eval/run_eval.py --only KB-08,KB-18 --out raw_results_subset.json     # 指定用例回归
 ```
 

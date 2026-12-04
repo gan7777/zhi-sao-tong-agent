@@ -15,13 +15,19 @@ if not Path(get_abs_path(chroma_conf["persist_directory"])).exists():
     VectorStoreService().load_document()
     st.rerun()
 
+import os
 from agent.react_agent import ReactAgent
-st.title("智扫通机器人智能客服")
+from agent.supervisor_graph import MultiAgent
+
+# AGENT_MODE=single（默认，原单 Agent）/ multi（Supervisor + 3 SubAgent）
+# 两个类都实现 execute_stream，UI 层无需区分
+AGENT_MODE = os.getenv("AGENT_MODE", "single").lower()
+st.title("智扫通机器人智能客服" + (" · 多 Agent 模式" if AGENT_MODE == "multi" else ""))
 st.divider()
 
 # 1. 初始化智能体（只创建一次）
 if "agent" not in st.session_state:
-    st.session_state["agent"] = ReactAgent()
+    st.session_state["agent"] = MultiAgent() if AGENT_MODE == "multi" else ReactAgent()
 
 # 2. 初始化消息历史（只创建一次）
 if "message" not in st.session_state:

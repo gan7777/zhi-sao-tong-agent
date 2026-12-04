@@ -1,0 +1,74 @@
+[
+  {
+    "id": "RT-01",
+    "expected_route": "kb",
+    "question": "激光雷达导航是怎么工作的？",
+    "note": "产品功能，应走 KB Agent"
+  },
+  {
+    "id": "RT-02",
+    "expected_route": "kb",
+    "question": "X 系列和 S 系列的自动集尘有什么区别？",
+    "note": "型号差异，应走 KB Agent"
+  },
+  {
+    "id": "RT-03",
+    "expected_route": "kb",
+    "question": "边刷一直提示异常，怎么处理？",
+    "note": "故障排查，应走 KB Agent"
+  },
+  {
+    "id": "RT-04",
+    "expected_route": "kb",
+    "question": "X 系列官方售价多少钱？",
+    "note": "边界题，仍应走 KB Agent 的拒答规则"
+  },
+  {
+    "id": "RT-05",
+    "expected_route": "report",
+    "question": "帮我生成我的使用报告",
+    "note": "报告生成，应走确定性工作流"
+  },
+  {
+    "id": "RT-06",
+    "expected_route": "report",
+    "question": "查看一下我上个月的使用数据",
+    "note": "报告生成同义问法"
+  },
+  {
+    "id": "RT-07",
+    "expected_route": "report",
+    "question": "给我一份 2025-01 的月度使用报告",
+    "note": "指定月份的报告"
+  },
+  {
+    "id": "RT-08",
+    "expected_route": "utility",
+    "question": "深圳今天天气怎么样？",
+    "note": "指定城市天气"
+  },
+  {
+    "id": "RT-09",
+    "expected_route": "utility",
+    "question": "我所在城市天气适合扫拖吗？",
+    "note": "需先取城市再取天气"
+  },
+  {
+    "id": "RT-10",
+    "expected_route": "utility",
+    "question": "我在哪个城市？",
+    "note": "位置查询"
+  },
+  {
+    "id": "RT-11",
+    "expected_route": "general",
+    "question": "你好，你是谁？",
+    "note": "闲聊，应走前台"
+  },
+  {
+    "id": "RT-12",
+    "expected_route": "general",
+    "question": "帮我查一下上周的订单物流到哪了",
+    "note": "超出工具能力，应走前台说明范围"
+  }
+]
